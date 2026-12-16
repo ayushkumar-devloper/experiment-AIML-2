@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Room Booking Form</title>
+</head>
+<body>
+    <fieldset>
+        <legend>Hotel Room Booking Form</legend>
+        <form action="./responce.html" method="get">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter Your Name" required><br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter Your Mail" required><br><br>
+
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" name="phone"><br><br>
+
+            <label for="checking">Check-in:</label>
+            <input type="date" name="checking" id="checking"><br><br>
+
+            <label for="checkout">Check-out:</label>
+            <input type="date" name="checkout" id="checkout"><br><br>
+
+            <label for="lang">Room Type:</label>
+            <select name="lang" id="lang">
+                <option value="select">select</option>
+                <option value="Single Room">Single Room</option>
+                <option value="Double Room">Double Room</option>
+            </select><br><br>
+
+            <label for="att">Number Of Guests:</label>
+            <input type="number" name="att" id="att" min="1"><br><br>
+
+            <label for="add">Special Requests:</label><br>
+            <textarea name="add" id="add" rows="3" cols="30"></textarea><br><br>
+
+            <input type="submit" value="Book Now">
+            <input type="reset" value="Reset">
+        </form>
+    </fieldset>
+</body>
+</html>
