@@ -5,6 +5,7 @@ HTML & CSS Web Design Practicals repository.
 ## Experiments
 
 - **Experiment 1** ([experiment1.html](experiment1.html)) — Course Curriculum page with ordered, unordered, description, nested, and mixed lists.
+- **Experiment 2** ([experiment2/index.html](experiment2/index.html)) — Daily News Website using semantic HTML, external CSS ([style.css](experiment2/style.css)), image, audio, video, and YouTube iframe.
 - **Experiment 3** ([experiment3.html](experiment3.html)) — College Timetable (CSE Department) using HTML tables, `rowspan`, `colspan`, and nested tables.
 - **Experiment 4** ([experiment4.html](experiment4.html)) — Hotel Room Booking Form submitting to [responce.html](responce.html).
 - **Experiment 5** ([experiment5.html](experiment5.html)) — Student Registration Form submitting to [responce.html](responce.html).
