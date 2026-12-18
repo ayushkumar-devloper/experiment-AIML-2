@@ -3,24 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Experiment 7 - Website Navigation</title>
     <link rel="stylesheet" href="experiment7.css">
 </head>
 <body>
     <div id="container">
-        <h1 id="h1">My <span id="span1"> Website </span>Navigation</h1>
-        <div class="elements">
-            <a id="btn1" href="#">Home</a>
-            <a id="btn2" href="#">About</a>
-            <a id="btn3" href="#">Contact</a>
-            <a id="btn4" href="#">Services</a>
-        </div>
-        <div class="elements2">
-             <a id="btn5" href="#">Dashboard</a>
-            <a id="btn6" href="#">Profile</a>
-            <a id="btn7" href="#">Messages</a>
-            <a id="btn8" href="#">LogOut</a>
-        </div>
+        <h1 id="h1">My <span id="span1">Website</span> Navigation</h1>
+        <nav class="elements" aria-label="Primary navigation">
+            <a id="btn1" href="index.html">Home</a>
+            <a id="btn2" href="#about">About</a>
+            <a id="btn3" href="#contact">Contact</a>
+            <a id="btn4" href="#services">Services</a>
+        </nav>
+        <nav class="elements2" aria-label="User navigation">
+            <a id="btn5" href="#dashboard">Dashboard</a>
+            <a id="btn6" href="#profile">Profile</a>
+            <a id="btn7" href="#messages">Messages</a>
+            <a id="btn8" href="#logout">LogOut</a>
+        </nav>
     </div>
+    <p style="text-align: center;"><a href="index.html">Back to Experiments Index</a></p>
 </body>
-</html> 
+</html>
