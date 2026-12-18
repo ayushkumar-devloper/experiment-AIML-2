@@ -32,6 +32,7 @@ nav li {
 nav a {
     color: white;
     text-decoration: none;
+    transition: color 0.2s ease;
 }
 
 nav a:hover {
@@ -40,9 +41,11 @@ nav a:hover {
 
 main {
     width: 85%;
+    max-width: 960px;
     margin: 20px auto;
     background-color: white;
-    padding: 15px;
+    padding: 20px;
+    border-radius: 6px;
 }
 
 section {
@@ -50,7 +53,8 @@ section {
 }
 
 article {
-    border: 1px solid gray;
+    border: 1px solid #d1d5db;
+    border-radius: 4px;
     padding: 15px;
     margin-bottom: 15px;
 }
