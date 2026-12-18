@@ -1,8 +1,6 @@
-SYLLABUS-BASED NEWS WEBSITE PRACTICAL
+SYLLABUS-BASED NEWS WEBSITE PRACTICAL (Experiment 2)
 
-Files: index.html and style.css
-1. Open this folder in VS Code.
-2. Open index.html and choose Open with Live Server.
-3. This example uses topics present in the uploaded lab manual: HTML page structure, headings, paragraphs, semantic elements, lists for navigation, hyperlinks, image, audio, video and YouTube iframe, plus basic CSS.
-4. Internet is needed for the sample image and YouTube iframe.
-5. To play local audio/video, put sample-audio.mp3 and sample-video.mp4 in this folder.
+Files: index.html, style.css, news.jpg.jpg, sample-audio.mp3.mp3, sample-video.mp4.mp4
+1. Open the experiment-AIML-2 folder in VS Code.
+2. Open index.html (or experiment2/index.html) and choose Open with Live Server.
+3. Demonstrates HTML page structure, semantic elements, navigation list, hyperlinks, local image/audio/video, and YouTube iframe with external CSS.
