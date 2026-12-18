@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hotel Room Booking Form</title>
+    <title>Experiment 4 - Hotel Room Booking Form</title>
 </head>
 <body>
     <fieldset>
@@ -16,30 +16,32 @@
             <input type="email" id="email" name="email" placeholder="Enter Your Mail" required><br><br>
 
             <label for="phone">Phone:</label>
-            <input type="tel" id="phone" name="phone"><br><br>
+            <input type="tel" id="phone" name="phone" placeholder="Enter phone number"><br><br>
 
             <label for="checking">Check-in:</label>
-            <input type="date" name="checking" id="checking"><br><br>
+            <input type="date" name="checking" id="checking" required><br><br>
 
             <label for="checkout">Check-out:</label>
-            <input type="date" name="checkout" id="checkout"><br><br>
+            <input type="date" name="checkout" id="checkout" required><br><br>
 
             <label for="lang">Room Type:</label>
-            <select name="lang" id="lang">
-                <option value="select">select</option>
+            <select name="lang" id="lang" required>
+                <option value="">Select room type</option>
                 <option value="Single Room">Single Room</option>
                 <option value="Double Room">Double Room</option>
+                <option value="Deluxe Room">Deluxe Room</option>
             </select><br><br>
 
             <label for="att">Number Of Guests:</label>
-            <input type="number" name="att" id="att" min="1"><br><br>
+            <input type="number" name="att" id="att" min="1" max="10" placeholder="1"><br><br>
 
             <label for="add">Special Requests:</label><br>
-            <textarea name="add" id="add" rows="3" cols="30"></textarea><br><br>
+            <textarea name="add" id="add" rows="3" cols="30" placeholder="Any requests..."></textarea><br><br>
 
             <input type="submit" value="Book Now">
             <input type="reset" value="Reset">
         </form>
     </fieldset>
+    <p><a href="index.html">Back to Experiments Index</a></p>
 </body>
 </html>
