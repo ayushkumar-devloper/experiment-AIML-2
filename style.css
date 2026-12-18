@@ -1,0 +1,30 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 780px;
+    margin: 30px auto;
+    padding: 0 16px;
+    background-color: #f7f9fc;
+    color: #1f2937;
+}
+h1 {
+    color: #1d4ed8;
+}
+ul {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    gap: 10px;
+}
+li a {
+    display: block;
+    padding: 12px 14px;
+    background: #ffffff;
+    border: 1px solid #dbe2ea;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #111827;
+}
+li a:hover {
+    border-color: #2563eb;
+    background-color: #eff6ff;
+}
