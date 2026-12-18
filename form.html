@@ -2,62 +2,53 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0"
-    />
-    <title>Document</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BioData Form</title>
   </head>
   <body>
     <fieldset>
       <legend>Biodata</legend>
-      <form action="./responce.html" name="" target="" method="GET">
+      <form action="./responce.html" method="GET">
         <label for="name">Username:</label>
-        <input
-          type="text"
-          name="name"
-          id="name"
-          placeholder="Enter your Name"
-        /><br /><br />
+        <input type="text" name="name" id="name" placeholder="Enter your Name" required /><br /><br />
 
         <label for="pass">Password:</label>
-        <input type="password" name="pass" id="pass" /><br /><br />
+        <input type="password" name="pass" id="pass" required /><br /><br />
 
         <label for="dob">DOB:</label>
-        <input type="date" name="dob" id="dob" /> <br /><br />
+        <input type="date" name="dob" id="dob" /><br /><br />
 
-        <label for="gender">Gender:</label>
-        <input type="radio" name="gender" id="Male" />
-        <label for="Male">Male</label>
-        <input type="radio" name="gender" id="Female" />
-        <label for="gender">Female</label><br /><br />
+        <span>Gender:</span>
+        <input type="radio" name="gender" id="male" value="Male" />
+        <label for="male">Male</label>
+        <input type="radio" name="gender" id="female" value="Female" />
+        <label for="female">Female</label><br /><br />
 
-        <label for="lang" id="lang">Select Language</label>
+        <label for="lang">Select Language:</label>
         <select name="lang" id="lang">
-            <option value="select">select</option>
+            <option value="">select</option>
             <option value="C">C</option>
             <option value="C++">C++</option>
             <option value="CSS">CSS</option>
-        </select><br><br>
+        </select><br /><br />
 
-        <label for="hobb">Hobbies:</label>
-        <input type="checkbox" name="hobb1" id="hobb" />
-        <label for="hobb">Football</label>
-        <input type="checkbox" name="hobb2" id="hobb" />
-        <label for="hobb">Cricket</label><br /><br />
+        <span>Hobbies:</span>
+        <input type="checkbox" name="hobb" id="hobb-football" value="Football" />
+        <label for="hobb-football">Football</label>
+        <input type="checkbox" name="hobb" id="hobb-cricket" value="Cricket" />
+        <label for="hobb-cricket">Cricket</label><br /><br />
 
-        <label for="add">Address</label>
+        <label for="add">Address:</label>
         <textarea name="add" id="add"></textarea><br /><br />
 
-        <label for="tel">Phone</label>
-        <input type="tel" name="tel" id="tel" /><br />
-        <br />
+        <label for="tel">Phone:</label>
+        <input type="tel" name="tel" id="tel" /><br /><br />
 
         <label for="email">Email:</label>
         <input type="email" name="email" id="email" /><br /><br />
 
-        <label for="">Attempt</label>
-        <input type="number" name="att" id="att" /><br /><br />
+        <label for="att">Attempt:</label>
+        <input type="number" name="att" id="att" min="1" /><br /><br />
 
         <label for="url">Homepage:</label>
         <input type="url" name="url" id="url" /><br /><br />
@@ -65,9 +56,10 @@
         <label for="file">Resume Upload:</label>
         <input type="file" name="file" id="file" /><br /><br />
 
-        <input type="submit" value="Book Now"/>
-        <input type="reset" />
+        <input type="submit" value="Submit" />
+        <input type="reset" value="Reset" />
       </form>
     </fieldset>
+    <p><a href="index.html">Back to Experiments Index</a></p>
   </body>
 </html>
